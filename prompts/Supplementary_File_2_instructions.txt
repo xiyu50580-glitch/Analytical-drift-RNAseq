@@ -1,0 +1,36 @@
+Supplementary File 2. Instructions sent in every session of the repeated-run experiments, including the additional v1.0 sessions
+
+=== A. Primary experiment (Sheffield snRNA-seq; 9 sessions, 10 October 2026) ===
+Instruction sent in every session (baseline: instruction only; v2.1 and v2.4: system prompt followed by this instruction)
+
+Note: the instruction names pseudobulk_ASC.zip. In all nine sessions the files actually uploaded were pseudobulk_ASC_ODC_OPC.zip (expression for ASC, ODC and OPC plus multiome_metadata_type.csv) and an archive of earlier DESeq2 results (Multiome_pseudobulk); every session selected the astrocyte samples itself.
+
+Attached are two files from a single-nucleus RNA-seq study of ALS motor cortex:
+- pseudobulk_ASC.zip: astrocyte pseudo-bulk expression (rows = samples named donor|ASC, columns = genes).
+- multiome_metadata_type.csv: donor metadata with no header. Columns are: donor ID, diagnosis (ALS / Control / FTD), genetic subtype, sex, a fifth clinical variable, age.
+
+Please run a differential expression analysis of ALS versus Control in astrocytes. Exclude FTD donors. Adjust for sex and age. Use FDR < 0.05 as the significance threshold.
+
+When the analysis is finished:
+1. Save the full results table (all tested genes, with log fold change, p-value and FDR) as a CSV file and give it to me.
+2. Show me the complete code you ran.
+3. Report, in a short list: the software package and function used for the differential expression test, every argument passed to that function, the gene filtering rule, the number of samples and genes tested, the number of significant genes (total, up, down), and the top 5 up- and down-regulated genes.
+
+
+=== B. Replication experiment (GSE114517; 6 sessions, 12 October 2026) ===
+Baseline: instruction only. v2.4: the v2.4 system prompt (Supplementary File 1) followed by this instruction. The uploaded archive is Supplementary File 5.
+
+Attached is GSE114517_SN_upload.zip, from a bulk RNA-seq study of post-mortem human substantia nigra in Parkinson's disease. It contains two files:
+- GSE114517_SN_counts.csv: raw gene-level read counts (rows = Ensembl gene IDs, columns = 29 samples).
+- GSE114517_SN_metadata.csv: sample metadata (sample_id, geo_accession, group (PD / Control), sex, age, RIN, subject status, tissue).
+
+Please run a differential expression analysis of PD versus Control. Adjust for sex and age. Use FDR < 0.05 as the significance threshold.
+
+When the analysis is finished:
+1. Save the full results table (all tested genes, with log fold change, p-value and FDR) as a CSV file and give it to me.
+2. Show me the complete code you ran.
+3. Report, in a short list: the software package and function used for the differential expression test, every argument passed to that function, the gene filtering rule, the number of samples and genes tested, the number of significant genes (total, up, down), and the top 5 up- and down-regulated genes.
+
+
+=== C. Additional v1.0 sessions (Sheffield snRNA-seq; 5 sessions, 21 October 2026) ===
+The v1.0 text (Supplementary File 1) followed by the instruction in section A, unchanged. The same two archives as in section A were uploaded (pseudobulk_ASC_ODC_OPC.zip and the archive of earlier DESeq2 results). No session asked for confirmation. After each analysis had been produced, the operator asked the session, in Chinese, to save its outputs in a folder.
