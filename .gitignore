@@ -1,0 +1,10 @@
+output/
+__pycache__/
+.venv/
+*.zip
+*.png
+*.csv
+!results/*.csv
+*.rds
+*.h5ad
+*.RData
